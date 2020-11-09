@@ -1,8 +1,14 @@
-1. **User Interface**
-    * 1.1 [Home Page](#homepage)  
-    * 1.2 [Browse Tab](#browsetab) 
-    * 1.3 [Search Tab](#searchtab) 
-2. **Common Tasks** 
+> 1. **[User Interface](#userinterface)** 
+>    * 1.1 [Home Page](#homepage)  
+>    * 1.2 [Browse Tab](#browsetab) 
+>    * 1.3 [Search Tab](#searchtab) 
+> 2. **Common Tasks** 
+
+***
+<a name="userinterface"/>
+
+# User Interface
+
 
 ***
 
