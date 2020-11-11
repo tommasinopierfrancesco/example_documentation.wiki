@@ -1,10 +1,13 @@
-  1. [Browse](#browse) 
-  2. [Search](#search) 
-  3. [Mappings](#mappings) 
-  4. [Recommender](#recommender) 
-  5. [Annotator](#annotator) 
-  6. [Projects](#projects) 
-  7. [Vocbench](#vocbench)
+> Contents
+> 1. [Browse](#browse) 
+> 2. [Search](#search) 
+> 3. [Mappings](#mappings)  
+>   3.1 [Mapping Sources](#mappingsources)  
+>   3.2 [Mapping Relationship](#mappingrelationships)   
+> 4. [Recommender](#recommender) 
+> 5. [Annotator](#annotator) 
+> 6. [Projects](#projects) 
+> 7. [Vocbench](#vocbench)
 
 
 ***
