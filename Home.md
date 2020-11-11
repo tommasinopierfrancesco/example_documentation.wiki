@@ -1,2 +1,3 @@
 Welcome to the example_documentation wiki!
-- EcoPortal Help Documentation: [EcoPortal Help](https://github.com/tommasinopierfrancesco/example_documentation/wiki/EcoPortal-Help)
+- General Information: [EcoPortal](https://github.com/tommasinopierfrancesco/example_documentation/wiki/)
+- EcoTools Documentation: [EcoTools](https://github.com/tommasinopierfrancesco/example_documentation/wiki/EcoTools)
